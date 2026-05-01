@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\model\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\model\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\controllers\\creditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\credittrackerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\credittrackerapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|c:\\users\\swapn\\source\\repos\\credittrackerapi\\credittrackerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74586F96-CF3E-453C-AF05-A0F3995FFD42}|CreditTrackerAPI\\CreditTrackerAPI.csproj|solutionrelative:credittrackerapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260501060257_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Migrations\\20260501060257_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T06:02:58.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreditTrackerAPI",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\CreditTrackerAPI.csproj",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\CreditTrackerAPI.csproj",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\CreditTrackerAPI.csproj",
+              "RelativeToolTip": "CreditTrackerAPI\\CreditTrackerAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-01T05:43:10.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditController.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Controllers\\CreditController.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Controllers\\CreditController.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Controllers\\CreditController.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Controllers\\CreditController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:18:20.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\appsettings.json",
+              "RelativeToolTip": "CreditTrackerAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-01T05:09:38.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:08:26.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Program.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:06:50.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:05:59.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Credit.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Model\\Credit.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Model\\Credit.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Model\\Credit.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Model\\Credit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:03:50.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Model\\User.cs",
+              "RelativeDocumentMoniker": "CreditTrackerAPI\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\swapn\\source\\repos\\CreditTrackerAPI\\CreditTrackerAPI\\Model\\User.cs",
+              "RelativeToolTip": "CreditTrackerAPI\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:02:59.575Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

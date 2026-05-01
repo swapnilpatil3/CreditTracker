@@ -1,0 +1,6 @@
+@CreditTrackerAPI_HostAddress = http://localhost:5201
+
+GET {{CreditTrackerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
